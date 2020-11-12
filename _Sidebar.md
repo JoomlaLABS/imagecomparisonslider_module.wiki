@@ -1,6 +1,6 @@
 ## Documentation
-* [Backend Configuration](#)
-* [Frontend Rendering](#)
+* [Backend Configuration](https://github.com/JoomlaLABS/imagecomparisonslider_module/wiki/Backend-Configuration)
+* [Frontend Rendering](https://github.com/JoomlaLABS/imagecomparisonslider_module/wiki/Fontend-Rendering)
 
 ## Download
 * [Releases](https://github.com/JoomlaLABS/btcdonation_module/releases)
