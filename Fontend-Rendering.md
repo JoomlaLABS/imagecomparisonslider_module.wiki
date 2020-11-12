@@ -7,3 +7,4 @@ The effect is best appreciated when the subject of the two images is the same an
 | ![screenshot](https://joomlalabs.sviluppo.online/images/extension/jl-image-comparison-slider/frontend-berlino-samariterstrasse.png "Joomla!LABS - Image Comparison Module frontend preview Berlino Samariterstrasse")  | ![screenshot](https://joomlalabs.sviluppo.online/images/extension/jl-image-comparison-slider/frontend-porto-beirut.jpg "Joomla!LABS - Image Comparison Module frontend preview Porto Beirut")  |
 | ------------- | ------------- |
 | ![screenshot](https://joomlalabs.sviluppo.online/images/extension/jl-image-comparison-slider/frontend-strada.jpg "Joomla!LABS - Image Comparison Module frontend preview Strada")  | ![screenshot](https://joomlalabs.sviluppo.online/images/extension/jl-image-comparison-slider/frontend-berlino-reichstag.png "Joomla!LABS - Image Comparison Module frontend preview Berlino Reichstag")  |
+
